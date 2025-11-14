@@ -81,6 +81,12 @@ The **Career Guidance & Personality Assessment Platform** is an intelligent web 
 ## 3. System Architecture
 
 ### High-Level Architecture
+::: mermaid
+ graph LR;
+A[Wiki supports Mermaid] --> B[Visit <a href="https://www.mermaidchart.com/app/projects/3c464276-84d0-4b39-8f7c-20df7d3eb59f/diagrams/51069b66-98c0-4e68-a860-b23f58cd5ba1/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiNTEwNjliNjYtOThjMC00ZTY4LWE4NjAtYjIzZjU4Y2Q1YmExIiwiYWNjZXNzIjoiRWRpdCIsImlhdCI6MTc2MzEwMDI0NH0.elG8Tf_3uVvaH8DtaUvXgldfgRqKB0md6JAo-H0wwL0">Mermaid Chart Diagram</a>];
+
+:::
+
 
 ```mermaid
 graph TB
