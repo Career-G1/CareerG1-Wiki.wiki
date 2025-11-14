@@ -82,13 +82,6 @@ The **Career Guidance & Personality Assessment Platform** is an intelligent web 
 
 ### High-Level Architecture
 ::: mermaid
- graph LR;
-A[Wiki supports Mermaid] --> B[Visit <a href="https://www.mermaidchart.com/app/projects/3c464276-84d0-4b39-8f7c-20df7d3eb59f/diagrams/51069b66-98c0-4e68-a860-b23f58cd5ba1/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiNTEwNjliNjYtOThjMC00ZTY4LWE4NjAtYjIzZjU4Y2Q1YmExIiwiYWNjZXNzIjoiRWRpdCIsImlhdCI6MTc2MzEwMDI0NH0.elG8Tf_3uVvaH8DtaUvXgldfgRqKB0md6JAo-H0wwL0">Mermaid Chart Diagram</a>];
-
-:::
-
-
-```mermaid
 graph TB
     subgraph "User Layer"
         A[Web Browser]
@@ -151,7 +144,10 @@ graph TB
     R --> M
     R --> N
     S --> R
-```
+:::
+
+
+
 
 ### Architecture Explanation (Simple Terms)
 
@@ -229,8 +225,8 @@ Think of the system like a restaurant:
 
 ### Entity Relationship Diagram
 
-```mermaid
-erDiagram
+::: mermaid
+ erDiagram
     USER ||--o{ ASSESSMENT : takes
     USER ||--o{ MENTOR_PROFILE : "can become"
     USER ||--o{ PARENT_CHILD : "is parent of"
@@ -347,7 +343,9 @@ erDiagram
         string relationship_type
         timestamp linked_at
     }
-```
+:::
+
+
 
 ### Database Design Explanation
 
@@ -402,8 +400,8 @@ Think of each table as a spreadsheet in Excel. Each row is one record, each colu
 
 ### User Registration & Login Flow
 
-```mermaid
-sequenceDiagram
+::: mermaid
+ sequenceDiagram
     participant User
     participant Frontend
     participant Backend
@@ -423,7 +421,9 @@ sequenceDiagram
     Frontend-->>User: Redirect to Dashboard
     
     Note over User,PostgreSQL: Login uses same flow but checks password hash
-```
+:::
+
+
 
 **Flow Explanation (Simple Terms)**:
 
@@ -441,7 +441,7 @@ sequenceDiagram
 
 ### Complete Assessment Journey
 
-```mermaid
+::: mermaid
 flowchart TD
     A[Student Logs In] --> B[Dashboard Shows 'Take Assessment']
     B --> C[Click Start Assessment]
@@ -480,7 +480,9 @@ flowchart TD
     Z --> AB[Show Career Recommendations]
     Z --> AC[Show Matched Mentors]
     Z --> AD[Show Learning Roadmap]
-```
+:::
+
+
 
 **Step-by-Step Explanation**:
 
@@ -524,8 +526,8 @@ flowchart TD
 
 ### AI Recommendation Engine Workflow
 
-```mermaid
-flowchart LR
+::: mermaid
+ flowchart LR
     subgraph Input
         A[Assessment Summary Text]
     end
@@ -562,7 +564,8 @@ flowchart LR
     end
     
     A --> B --> C --> D --> E --> F --> G --> H --> I --> J --> K --> L --> M --> N --> O --> P --> Q
-```
+:::
+
 
 **How Vector Search Works (Simple Analogy)**:
 
@@ -581,7 +584,7 @@ In our system:
 
 ### Mentor Matching Workflow
 
-```mermaid
+::: mermaid
 sequenceDiagram
     participant Student
     participant Backend
@@ -610,7 +613,9 @@ sequenceDiagram
     PostgreSQL-->>Backend: [Mentor Details with Bios]
     
     Backend-->>Student: Top 3 Matched Mentors with Scores
-```
+:::
+
+
 
 **Matching Algorithm Explained**:
 
@@ -635,8 +640,8 @@ Result: John ranks higher despite Sarah's higher personality match
 
 ### Admin Analytics Dashboard Flow
 
-```mermaid
-flowchart TD
+::: mermaid
+ flowchart TD
     A[Admin Logs In] --> B[Request Dashboard Data]
     B --> C[Backend Aggregates Data]
     
@@ -663,7 +668,8 @@ flowchart TD
     O --> Q[Bar Chart: Popular Careers]
     O --> R[Pie Chart: Assessment Completion]
     O --> S[Table: Top Mentors]
-```
+:::
+
 
 ---
 
@@ -671,7 +677,7 @@ flowchart TD
 
 ### Dependency Graph
 
-```mermaid
+:::mermaid
 graph TD
     A[Infrastructure Setup] --> B[Database Setup]
     A --> C[Docker Configuration]
@@ -698,7 +704,7 @@ graph TD
     G --> O
     
     N --> P[Parent View]
-```
+:::
 
 ### Dependency Explanation Table
 
@@ -741,7 +747,7 @@ Think of building a house:
 
 ### Phase Timeline
 
-```mermaid
+:::mermaid
 gantt
     title Development Roadmap
     dateFormat YYYY-MM-DD
@@ -773,7 +779,7 @@ gantt
     section Testing & Deploy
     Integration Testing         :test, after parent, 5d
     Production Deployment       :deploy, after test, 3d
-```
+:::
 
 ### Phase 1: Foundation (Week 1)
 
