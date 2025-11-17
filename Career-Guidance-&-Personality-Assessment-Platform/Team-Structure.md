@@ -2,5 +2,5 @@
 | --- | --- |
 | **POCs** | Chakri, Charitha, Hrithik |
 | **Frontend** | Deepak, Revathi, Vyshnavi Y |
-| **Backend** | Leena, Lokesh, Thulasi |
-| **DB + Docker + Infrastructure** | Moksha Rao, Vinay, Vyshnavi P |
+| **Backend + DB** | Leena, Lokesh, Thulasi,Moksha Rao, Vinay |
+| **DB + Docker + Infrastructure** |  Vyshnavi P |
