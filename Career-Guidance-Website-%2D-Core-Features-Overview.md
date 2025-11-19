@@ -4,21 +4,6 @@ Navigation Bar Features
 Below is a sample navigation bar layout with dropdown options.
 
 
-
-
-**Dropdown Options:**
-
-**_For Parents:_**
-
-i) Know your child's metrics
-ii) Connect to a counsellor
-
-**_For Students:_**
-
-i) Have a look at your metrics
-ii) Connect to a teacher
-
-
 **NAVIGATION BAR SAMPLE IMAGE:**
 
 ![Screenshot 2025-11-17 at 10.26.35 PM.png](/.attachments/Screenshot%202025-11-17%20at%2010.26.35 PM-394df2d3-ad7b-461a-84fa-9c5d4b220a81.png)<br> 
