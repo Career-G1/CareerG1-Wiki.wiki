@@ -4,7 +4,7 @@ This module consists of a feature from the parents dashboards named "**Career st
 
 This is a table containing list of streams of all the major states based on the respective state boards.
 
-This table consists of rows which are **States** and columns containing (Science / Commerce / Arts / Vocational) **Streams** along with the state boards official website links.
+This table consists of rows which are **States** and columns containing (Science / Commerce / Arts / Vocational) **Streams** along with the state board's official website links.
 
 <br>
 <br>
