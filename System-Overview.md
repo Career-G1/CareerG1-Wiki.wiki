@@ -24,7 +24,7 @@
 
 ### **Parent Dashboard**
 
-*   Parent enters **marks**, board (CBSE/ICSE/State), class (8–12)
+*   Parent enters **marks**, board (CBSE/ICSE/State), class (after 12 and Graduation )
     
 *   System outputs:
     *   **Career stream suggestions** (Science / Commerce / Arts / Vocational)
@@ -114,7 +114,7 @@ You will map students like this:
 
 For every student, generate:
 
-### **Step 1: Choose the Education Stream (after 10th or 12th)**
+### **Step 1: Choose the Education Stream (after 10th or  after 12 and Graduation)**
 
 Examples:
 *   Engineering → **Science (PCM)**
