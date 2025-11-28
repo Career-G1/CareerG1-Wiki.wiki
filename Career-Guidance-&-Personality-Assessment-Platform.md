@@ -24,7 +24,7 @@ The **Career Guidance & Personality Assessment Platform** is an intelligent web 
 
 ### Real-World Example
 
-**Scenario**: Sarah, a 10th-grade student, is confused about which career to pursue.
+**Scenario**: Sarah, a after 10+2th-grade student, is confused about which career to pursue.
 
 1. **She signs up** on our platform as a Student
 2. **Takes a 20-question assessment** covering interests, strengths, and preferences
@@ -57,7 +57,7 @@ The **Career Guidance & Personality Assessment Platform** is an intelligent web 
 ### Target Users
 
 #### Student (Primary)
-- Age: 14-25 years
+- Age: 18-25 years
 - Need: Career guidance, skill development roadmap
 - Pain Point: "I don't know what career suits me"
 
@@ -365,11 +365,11 @@ Think of each table as a spreadsheet in Excel. Each row is one record, each colu
 
 1. **USER → ASSESSMENT** (One-to-Many)
    - Real World: One student can take multiple assessments over time
-   - Example: Sarah takes assessment in Grade 10, again in Grade 12
+   - Example: Sarah takes assessment in Grade 10+2, again in Grade 12 + Behavioral and aptitude
 
 2. **ASSESSMENT → ASSESSMENT_RESULT** (One-to-One)
    - Real World: Each completed assessment generates exactly one result
-   - Example: Sarah's Grade 10 assessment produces one personality summary
+   - Example: Sarah's Grade assessment produces one personality summary
 
 3. **ASSESSMENT_RESULT → CAREER_RECOMMENDATION** (One-to-Many)
    - Real World: One assessment result produces multiple career suggestions
