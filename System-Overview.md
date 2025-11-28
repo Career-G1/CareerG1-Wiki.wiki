@@ -228,7 +228,7 @@ Example:
 *   If Art/Design marks high → suggest **Creative**
     
 You combine:
-*   Parent marks
+*   Parent marks (Enter percentage/ Marks for after 10+12)
     
 *   Student RIASEC
     
