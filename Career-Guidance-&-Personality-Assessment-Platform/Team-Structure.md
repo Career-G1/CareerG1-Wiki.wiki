@@ -11,8 +11,8 @@
 
 | Role | Members |
 | --- | --- |
-| **Scrum Master** | **Leena** |
-| **Product Owner** | Vinay |
+| **Scrum Master** | **Revathi** |
+| **Product Owner** | Thulasi |
 | **R&D (Research & Development)** | Hruthik, Deepak |
 | **POCs (Feature Leads)** | Chakri, Charitha, Hruthik |
 | **Frontend Team** | Deepak, Revathi, Vyshnavi Y |
