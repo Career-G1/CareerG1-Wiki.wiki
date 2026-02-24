@@ -6,8 +6,7 @@ How Agent Development Kit (ADK) Strengthens the Career Guidance Platform
 
 * * *
 
-1. Executive Summary
-====================
+
 
 The Agent Development Kit (ADK) is a modern framework for building autonomous AI agents that can reason, use tools, maintain state, and collaborate in multi-agent workflows.
 Integrating ADK into the Career Guidance Platform enables the system to evolve from:
@@ -21,10 +20,7 @@ This document explains:
 * * *
 
 1. What is ADK (Research Summary)
-=================================
 
-Definition
-----------
 
 ADK is an open-source, modular framework for building, testing, and deploying autonomous AI agents and multi-agent systems.
 It is designed to make agent development feel like traditional software engineering, with structured components, tools, and orchestration.
