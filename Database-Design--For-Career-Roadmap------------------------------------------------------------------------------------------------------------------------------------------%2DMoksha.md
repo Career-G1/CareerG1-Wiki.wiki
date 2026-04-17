@@ -91,5 +91,105 @@ Stores all major and minor student details.
   
     overall_percentage NUMERIC,  
   
-    year_of_passing INT  
-);
+    year_of_passing INT  );
+
+
+Note :- Here we can store multiple records per student/user
+
+### This table is designed for multiple records per student
+
+Example:
+
+| student_id | education_level | year | percentage |
+| --- | --- | --- | --- |
+| S1 | 10th | 2020 | 85 |
+| S1 | 12th | 2022 | 88 |
+| S1 | Graduation | 2025 | 75 |
+
+
+
+# **2** . **Parent_profile**
+
+**Stores**:
+  **Parent personal + financial + support capability info**
+Used for:
+*   financial guidance agent
+*   college affordability
+*   scholarship suggestions
+## 2.1 Parent Dashboard
+
+
+
+    CREATE TABLE parent_profile (
+
+    parent_id UUID PRIMARY KEY,
+
+    user_id UUID UNIQUE REFERENCES users(user_id),
+    
+    full_name VARCHAR(150),
+
+    phone VARCHAR(20),
+ 
+    email VARCHAR(255),
+
+    occupation VARCHAR(100),
+
+    annual_income NUMERIC,
+
+    highest_education VARCHAR(100),
+
+    city VARCHAR(100),
+
+    state VARCHAR(100),
+
+    willingness_for_loan BOOLEAN,   -- can take education loan
+
+    preferred_budget_range VARCHAR(50), -- low / medium / high
+
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP);
+2.2 PARENT_CHILD_MAPPING 
+-------------------------------
+
+
+  
+    CREATE TABLE parent_child_mapping (  
+
+    id UUID PRIMARY KEY,   
+
+    parent_id UUID REFERENCES parent_profile(parent_id), 
+  
+    student_id UUID REFERENCES student_profile(student_id),  
+    
+    relationship_type VARCHAR(50), -- father/mother/guardian  
+  
+    is_primary BOOLEAN DEFAULT TRUE,  
+  
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP  );
+
+
+
+🔹 `annual_income`
+------------------
+
+**Used for:**  Scholarships + affordability + fee category
+
+* * *
+
+🔹 `willingness_for_loan`
+-------------------------
+
+**Used for:** Loan-based roadmap suggestions
+
+* * *
+
+🔹 `preferred_budget_range`
+---------------------------
+
+**Used for:** Govt vs Private vs B-category decision
+
+* * *
+
+🔹 `highest_education`
+----------------------
+
+**Used for:** Parent awareness level (optional future AI feature)
