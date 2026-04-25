@@ -1,11 +1,10 @@
 
 ## **This database is designed to:**
-*   store complete student academic and personal details
-*   capture assessment responses
-*   calculate personality-based career insights
-*   generate structured career roadmaps
-*   support parent-driven decision inputs
-
+*   ✅ users (login)
+*   ✅ student + parent data
+*   ✅ academic + interests
+*   ✅ assessment + answers
+*   ✅ scoring + results
 
 
  **1.Core Entities**
